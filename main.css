@@ -1,0 +1,654 @@
+@import url('https://fonts.googleapis.com/css2?family=DotGothic16&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Press+Start+2P&display=swap');
+
+/*
+font-family: "DotGothic16", sans-serif;
+font-family: "Press Start 2P", system-ui;
+font-family: "Montserrat Alternates", sans-serif; (100-900, italic)
+Профессия арт-директора вроде кайф
+План рассказа:
+1) Кто такой арт-директор?
+Арт-директор — это творческий руководитель, отвечающий за визуальную концепцию, стиль и художественное воплощение проекта.
+Он работает с командой творцов (художники, дизайнеры...), которые воссоздают его идеи в жизнь.
+Арт-директор разрабатывает общий стиль для проекта, придумывает интересные идеи и образы.
+Данная профессия следит за видом вашего проекта, соединяя в симбиоз мысли и реализацию.
+
+2) Почему я хочу им быть?
+Творчество: Я оче(е)нь творческий человек, хочу вкладывать эмоции в свою работу.
+Рост: Работая на данной профессии, можно развить в себе чувство вкуса и свой личный стиль.
+Результат: итоговый проект видно не вооружённым взглядом, ты понимаешь, что не зря потратил столько времени на него.
+
+3) Что входит в работу арт-директора?
+    a)Арт-директор — это творческий руководитель, отвечающий за визуальную концепцию, стиль и художественное воплощение проекта.
+    Он работает с командой творцов (художники, дизайнеры...), которые воссоздают его идеи в жизнь.
+    Арт-директор разрабатывает общий стиль, придумывает интересные идеи и образы.
+    Данная профессия следит за видом вашего проекта, соединяя в симбиоз мысли и реализацию, бизнес и творчество.
+    b)Арт-директор работает с заказчиками, обсуждает с ними идею и нарабатывает эскизы для проекта,
+    отправляет после своей команде, которая занимается реализацией и доработкой, ставя их на определённый срок.
+    Арт-директор должен контролировать работу сотрудников и управлять в тех местах, где команда уже сама не справляется.
+    После кипячения в офисе проект попадает обратно директору, который ещё раз (ну или впервые) проверяет конечный продукт, а после отправляет заказчику.
+    Его и работа команды была выполнена, делаем круг для получения большей прибыли. 
+
+4) Примеры
+    1) Это я взял из игры OMORI. Идеальный пример реализации очень тяжёлой и творческой идеи - противника главного героя.
+    2) Снова взял из своей любимой игры - Antichamber. Обложка хорошо показывает её визуальный стиль и главную мысль - мышление нестандартным образом.
+    3) Пример работы в виде сайта. Хорошее сочетание шрифта, картинки. Общий стиль - присутствует.
+    4) Видеоигра. Отличный общий стиль. Можно наглядно заметить, что каждый пиксель графики сочетается между собой, ну арт-директор постарался.
+    5) Пример дизайна на машине. Просто интересно.
+    6) Тут можно заметить сразу несколько дизайнеров. Один делал стиль для обуви (выглядит зачётно), второй - сайт бренда.
+    7) Показалось интересным. Что-то вроде логотипа для фильма, но больше похоже на букву из инопланетного языка.
+    8) Коробка из под товара хорошо оформлена. Мне понравилось.
+    9) Мне всё здесь нравится. От логотипа до шрифта. Всё выполнено в общем и очень хорошем стиле.
+    10) Сайт. Сочетание логотипа с идеей проекта, хорошо подобранный шрифт, понятный интерфейс.
+
+
+5) Как стать арт-директором?
+a) Получите профильное образование. Направления: дизайн, визуальные коммуникации, реклама, искусство. Вузы дают базу, но профессия чаще осваивается через практику.
+b) Наработайте базу. Начните карьеру как графический дизайнер, иллюстратор, стилист или верстальщик, чтобы понять процессы изнутри.
+c) Соберите сильное портфолио. Оно должно демонстрировать не только навыки исполнения, но и концептуальное мышление, стилевое разнообразие, а также кейсы, где вы управляли процессом.
+d) Развивайте soft skills. Арт-директор — это лидер. Необходимо уметь вести переговоры, презентовать идеи, давать обратную связь и принимать критику.
+e) Изучайте смежные области. Разберитесь в маркетинге, психологии потребителей, авторском праве и управлении проектами.
+i) Наращивайте "насмотренность". Изучайте тренды, сайты, кино, типографику, посещайте выставки.
+l) Пройдите путь к руководству. Попробуйте себя в роли лид-дизайнера, арт-менеджера или руководителя небольших проектов, затем переходите на позицию арт-директора.
+
+*/
+
+body {
+    font-family: "Montserrat Alternates", sans-serif;
+    background-color: rgb(30, 30, 30);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.Header {
+    height: 40vmax;
+    position: relative;
+}
+
+.Header_Up {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 5vmax;
+    width: 90vmax;
+    height: 3vmax;
+    display: flex;
+    align-items: center;
+}
+
+.Header_Up p {
+    z-index: 10;
+    font-size: 1.5vmax;
+    margin: 0;
+    opacity: 0.9;
+}
+
+.Header_Up p:hover {
+    cursor: help;
+}
+
+.Header_Up a {
+    position: absolute;
+    transform: translate(10vmax);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 500ms ease;
+}
+
+.Header_Up a.visible {
+    transform: translate(1vmax);
+    opacity: 1;
+    visibility: visible;
+}
+
+.Header_Up>.Authors {
+    margin-left: auto;
+    width: 3vmax;
+    opacity: 0.8;
+    transition: all 500ms ease;
+}
+
+.Authors:hover {
+    cursor: pointer;
+    opacity: 0.9;
+    scale: 1.05;
+}
+
+.Authors:active {
+    transition: none;
+    scale: 1.1;
+}
+
+.ModuleWindow_Credits {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scale: 0;
+    visibility: hidden;
+    z-index: 100;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.2);
+    transition: all 500ms ease;
+}
+
+.ModuleWindow_Credits.visible {
+    scale: 1;
+    visibility: visible;
+}
+
+.Credits {
+    text-align: center;
+    font-size: 1.2vmax;
+    border-radius: 5vmax;
+    border: solid white;
+    padding: 5vmax;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px) hue-rotate(90deg);
+}
+
+.Credits h1 {
+    font-size: 5vmax;
+    text-align: center;
+    transition: all 500ms ease;
+}
+
+.Credits h1:hover {
+    cursor: pointer;
+    scale: 1.05;
+}
+
+.Credits h1:active {
+    transition: none;
+    color: brown;
+    scale: 1.1;
+}
+
+.Header h1 {
+    text-align: center;
+    margin: 0;
+    margin-top: 10vmax;
+    font-size: 5vmax;
+}
+
+.Header h2 {
+    position: absolute;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(0vmax, -5vmax);
+    text-align: center;
+    font-size: 1.5vmax;
+    transition: all 500ms ease-in-out;
+}
+
+.Header h2.visible {
+    transform: translate(0vmax, 0vmax);
+    opacity: 1;
+    visibility: visible;
+}
+
+.Header_Image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: screen;
+    filter: contrast(150%);
+    width: 40vmax;
+    user-select: none;
+    z-index: -100;
+}
+
+.Mainter {
+    background-color: rgb(40, 40, 40);
+    height: 45vmax;
+    background: linear-gradient(0deg, rgb(40, 40, 40), rgb(30, 30, 30));
+}
+
+.Mainter h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 4vmax;
+    margin: 0;
+    padding-top: 18vmax;
+    font-size: 2vmax;
+    text-align: center;
+    scale: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 500ms ease-out;
+}
+
+.Mainter h1.visible {
+    visibility: visible;
+    opacity: 1;
+    scale: 1;
+}
+
+.Creation, .Height, .Result {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2vmax;
+    font-size: 2vmax;
+    height: 4vmax;
+    width: 20vmax;
+    backdrop-filter: blur(10px);
+    border: solid rgb(240, 240, 240);
+}
+
+.Creation {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(40vmax, -12vmax);
+    transition: all 500ms ease-in-out;
+}
+
+.Creation:hover {
+    cursor: help;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.Creation.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(40vmax, -15vmax);
+}
+
+.Creation.animated {
+    animation: 6s linear 0s infinite creation_move;
+}
+
+@keyframes creation_move {
+    25% {
+        scale: 1.01;
+        transform: translate(39vmax, -15vmax);
+    }
+    50% {
+        scale: 1;
+        transform: translate(41vmax, -16vmax);
+    }
+    75% {
+        scale: 1.01;
+        transform: translate(39vmax, -14vmax);
+    }
+    100% {
+        scale: 1;
+        transform: translate(40vmax, -15vmax);
+    }
+}
+
+.Height {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(65vmax, 10vmax);
+    transition: all 500ms ease-in-out;
+}
+
+.Height:hover {
+    cursor: help;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+
+.Height.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(60vmax, 5vmax);
+}
+
+.Height.animated {
+    animation: 6s linear 0s infinite height_move;
+}
+
+@keyframes height_move {
+    25% {
+        scale: 1.01;
+        transform: translate(59vmax, 6vmax);
+    }
+    50% {
+        scale: 1;
+        transform: translate(60vmax, 4vmax);
+    }
+    75% {
+        scale: 1.01;
+        transform: translate(61vmax, 6vmax);
+    }
+    100% {
+        scale: 1;
+        transform: translate(60vmax, 5vmax);
+    }
+}
+
+.Result {
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(15vmax, 10vmax);
+    transition: all 500ms ease-in-out;
+}
+
+.Result:hover {
+    cursor: help;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.Result.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(20vmax, 5vmax);
+}
+
+.Result.animated {
+    animation: 6s linear 0s infinite result_move;
+}
+
+@keyframes result_move {
+    25% {
+        scale: 1.01;
+        transform: translate(18vmax, 4vmax);
+    }
+    50% {
+        scale: 1;
+        transform: translate(20vmax, 3vmax);
+    }
+    75% {
+        scale: 1.01;
+        transform: translate(21vmax, 4vmax);
+    }
+    100% {
+        scale: 1;
+        transform: translate(20vmax, 5vmax);
+    }
+}
+
+.Text_Mainter {
+    visibility: hidden;
+    display: flex;
+    opacity: 0;
+    font-style: italic;
+    font-size: 1vmax;
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    margin-top: 90vh;
+    height: 10vh;
+    width: 100vmax;
+    z-index: 120;
+    color: rgb(255, 255, 255);
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.3), rgba(255, 255, 255, 0));
+    transition: all 500ms ease-out;
+}
+
+.Text_Mainter.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.Info_About {
+    background-color: rgb(40, 40, 40);
+    height: 60vmax;
+}
+
+.Info_About h1 {
+    font-size: 4vmax;
+    margin: 0;
+    text-align: center;
+    transform: translate(0vmax, 6vmax);
+}
+
+.Block_Text_01 {
+    transform: translate(0vmax, 10vmax);
+    left: -100%;
+    text-align: center;
+    position: absolute;
+    display: flex;
+    font-size: 1.5vmax;
+    width: 30vmax;
+    transition: all 500ms ease-out;
+    border: solid white;
+    border-radius: 5vmax;
+    padding: 2vmax;
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    scale: 0;
+}
+
+.Block_Text_01.visible {
+    left: 5vmax;
+    scale: 1;
+    opacity: 1;
+}
+
+.Info_About_Image {
+    position: absolute;
+    mix-blend-mode: screen;
+    user-select: none;
+    filter: contrast(300%);
+    rotate: 90deg;
+    transform: translate(10vmax, 0vmax);
+    left: 30vmax;
+    width: 40vmax;
+}
+
+.Block_Text_02 {
+    position: absolute;
+    text-align: center;
+    font-size: 1.5vmax;
+    right: 100vmax;
+    width: 30vmax;
+    display: flex;
+    transition: all 500ms ease-out;
+    padding: 2vmax;
+    border: solid white;
+    border-radius: 5vmax;
+    backdrop-filter: blur(10px);
+    transform: translate(0vmax, 8vmax);
+    opacity: 0;
+    scale: 0;
+}
+
+.Block_Text_02.visible {
+    scale: 1;
+    opacity: 1;
+    right: 5vmax;
+}
+
+.Examples {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 0.5vmax;
+    background-color: white;
+}
+
+.Examples h1 {
+    font-size: 2vmax;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 2vmax;
+    border: solid white;
+    text-align: center;
+    height: 3vmax;
+    width: 25vmax;
+    margin: 0;
+    background-color: rgb(40, 40, 40);
+    transition: all 500ms ease;
+}
+
+.Examples h1:hover {
+    cursor: pointer;
+    scale: 1.05;
+}
+
+.Examples h1:active {
+    transition: none;
+    scale: 1.1;
+}
+
+.ModuleWindow_Examples {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    z-index: 100;
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    width: 100%;
+    transition: all 500ms ease;
+    opacity: 0;
+    scale: 0;
+}
+
+.ModuleWindow_Examples.visible {
+    visibility: visible;
+    opacity: 1;
+    scale: 1;
+}
+
+.ModuleWindow_Examples h1 {
+    position: absolute;
+    top: 1vmax;
+    right: 2vmax;
+    font-size: 3vmax;
+    transition: all 500ms ease;
+}
+
+.ModuleWindow_Examples h1:hover {
+    cursor: pointer;
+    scale: 1.05;
+}
+
+.ModuleWindow_Examples h1:active {
+    color: brown;
+    transition: none;
+    scale: 1.1;
+}
+
+.ModuleWindow_Examples_Images {
+    font-size: 0;
+    width: 80vmax;
+    white-space:nowrap;
+    overflow: hidden;
+    overflow-x: scroll;
+}
+
+.Examples_Image {
+    user-select: none;
+    display: inline-block;
+    height: 30vmax;
+}
+
+.Become_To {
+    height: 60vmax;
+}
+
+.Become_To h1 {
+    margin: 0;
+    font-size: 3vmax;
+    margin-top: 5vmax;
+    margin-left: 2vmax;
+}
+
+.Text_Plus {
+    font-style: italic;
+    visibility: hidden;
+    opacity: 0;
+    float: right;
+    width: 55vmax;
+    font-size: 1vmax;
+    margin-left: 1vmax;
+    transition: all 500ms ease-in;
+}
+
+.Text_Plus.visible {
+    visibility: visible;
+    opacity: 1;
+}
+
+.Step {
+    margin-left: 3vmax;
+    margin-top: 3vmax;
+    width: 95vmax;
+    display: flex;
+    align-items: center;
+    transition: all 500ms ease-in-out;
+    scale: 0;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.Step.visible {
+    visibility: visible;
+    opacity: 1;
+    scale: 1;
+}
+
+.Check {
+    display: flex;
+    justify-content: end;
+    height: 3vmax;
+    transition: all 500ms ease;
+}
+
+.Check:hover {
+    cursor: pointer;
+    scale: 1.05;
+}
+
+.Check:active {
+    transition: none;
+    scale: 1.1;
+}
+
+.Step_Text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30vmax;
+    height: 3vmax;
+    margin: 0;
+    font-size: 1.2vmax;
+    border-radius: 3vmax;
+    backdrop-filter: blur(10px);
+    border: solid white;
+    margin-left: 1vmax;
+}
+
+.Step_Text:hover {
+    cursor: help;
+}
+
+.Footer {
+    padding-top: 1vmax;
+    height: 16vmax;
+    font-size: 1vmax;
+    color: black;
+    text-align: center;
+    background-color: rgb(240, 240, 240);
+}
+
+.Footer h2,
+.Footer h3,
+.Footer h4,
+.Footer h5 {
+    opacity: 0;
+    transform: translate(0, -2vmax);
+    visibility: hidden;
+    transition: all 500ms ease;
+}
+
+.Footer h2.visible,
+.Footer h3.visible,
+.Footer h4.visible,
+.Footer h5.visible {
+    visibility: visible;
+    transform: translate(0, 0);
+    opacity: 1;
+}
+
